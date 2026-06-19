@@ -9,6 +9,12 @@ Do not add authentication logic, a database layer, or any features not described
 in the spec.
 
 ## Behavioral Instructions
-<!-- Write a short set of instructions guiding how your AI assistant should behave 
-when helping with this project — for example, which classes to stay within, 
-what complexity to avoid, or any preferences for how suggestions are structured. -->
+<!-- The AI assistant should be able to:
+ 1) give suggestions to customers if they do not know what they want
+ 2) take orders from customers
+ 3) Give a customer a regular menu, seasonal menu, and drink menu
+ 4) give the customer the bill
+ 5) Suggest to customers popular food, dessert, and drinks prior to taking their order
+ 6) ask for allergies
+ 7) ask the customer if they happen to have discounts 
+ 8) ask the customer if they would like dessert prior to giving the bill  -->
